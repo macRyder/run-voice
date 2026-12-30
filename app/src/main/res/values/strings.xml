@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Run Voice</string>
+    <string name="listener_name">Run Voice: read Google Health runs</string>
+</resources>
